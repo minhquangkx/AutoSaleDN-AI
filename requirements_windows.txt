@@ -1,0 +1,2 @@
+pywin32==306
+wfastcgi==3.0.0
